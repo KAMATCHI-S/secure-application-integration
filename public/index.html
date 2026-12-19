@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secure Application Form</title>
+</head>
+<body>
+  <h1>Internships</h1>
+  <div id="list"></div>
+
+  <form id="appForm" hidden>
+    <h2 id="formTitle"></h2>
+    <input type="hidden" id="internshipId">
+    <label>Name <input id="name" required minlength="2" maxlength="100"></label><br>
+    <label>Email <input id="email" type="email" required></label><br>
+    <label>Phone <input id="phone" pattern="\d{10}" maxlength="10"></label><br>
+    <label>Message <textarea id="message" maxlength="500"></textarea></label><br>
+    <button type="submit">Submit application</button>
+    <p id="status" role="alert"></p>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+</html>
